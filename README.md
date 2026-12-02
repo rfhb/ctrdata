@@ -954,7 +954,7 @@ table(docNames)
 [`webr`](https://docs.r-wasm.org/webr/latest/). For example, open
 <https://webr.r-wasm.org/latest/>, paste and run the following code in
 the browser (or open the example directly from this
-[link](https://webr.r-wasm.org/latest/#code=eJx9ks9u1DAQxiWOeQorlVBW3SSiR4vlQtUKqQK1VFyjsT2bGBw7a092CeLGE%2FAOfQyuPARvg72NdlstwqdvRv5%2Bnj%2F%2B%2BePBQo%2B%2FFPauAQtmCjo0krwCgmaHwld3DwNQ9%2Be87lyPdUw1Y0Bf%2F9eR9O8XWttAYEw1gPwCLYZCFrmBbxNuweRLlt99vL3RhEl6BOWTmElJtu1gHF3ki0V2Qso%2Fb9J1j4MLbMXyjmgIvK69G9AGqStfjlZv0QesFG7zfyGOT51i1p04RWRKsNcls04JzXnwsgkbExsopDMGJWlnE%2BQYNWm4yTg%2FxXkUNw7U7Yh%2BemfJXYoiY2yTQkLfP9qtWr3H0TthIJDr4SW07ZU28UJYDR0E5K%2BWHsNoKPCdpm4ZaFTT%2FTQg15byZSR6bHWIhgR8e3%2F94dNFbFPu61PiaUFKXCNdaTQq7OtZFxKMHA0QJu%2B6ilPzdAn7NR0A7Psbls374fxRFAt2zg65aKMGpVoXhxTEoX%2BN%2FiMybjY7i4cFRPZs9m1saxSVdvVcaX0Wv105B6W2JXVYCu928TNmfwE13%2Fge)).
+[link](https://webr.r-wasm.org/latest/#code=eJx9ksFO3DAQhtVrnsIKUpUVm0TlaHV7AYGQEBUU9RqN7dnEwrGDZ6LtSr31CfoOPEavfYieeJXaS1Tg0pxmJv7%2B%2FPM7P388ehjxl8ExdODB7clSpzkaYOh2qGJz%2BzgBD3%2BO2yGM2KZRNxPG9r9Ern%2B%2Fe7KeGJxrJtD30CNVuipvv9xcWcZyLcoFymXfTy7wSblaFYVR4mMtfDDKSklRd%2FTgElHp4BxqtsGLTYL%2FdV3eoEzgoidlKq4CmJsZ4%2F7SczhTVSHEQ24Z4%2FiMe7O5xjkG5YA4jPAe%2Bv7cunSANtMAhPLDOiLNjknuLA9r4tns7%2FYTSuu5XCfFiL2lBGTB07uLz19P0i764M%2Bo14aMukA%2Bt%2BgMHfxssx8NTs8OGDO%2BbVJUkc%2FgEE1%2Bu8gUK%2FH9Ux4sEUn5XFQrcfxmnHjuUJuD9qs5pNy%2FJamXD%2BSQj9IjCFEMzBPJto3bQTV92nNWjQ3tYr09SpddL01tfc0D1iqGXfoFir%2FmX8Uc)).
 
 See
 [here](https://docs.r-wasm.org/webr/latest/mounting.html#indexeddb-filesystem-storage)
@@ -1093,9 +1093,9 @@ for [R](https://www.r-project.org/),
 Please cite the package in any publication or work as follows as: Herold
 R (2026). “Aggregating and analysing clinical trials data from multiple
 public registers using R package ctrdata.” *Research Synthesis Methods*,
-*17*(3), 624–656. ISSN 1759-2879, 1759-2887.
+*17*(3), 624-656. ISSN 1759-2879, 1759-2887.
 <doi:10.1017/rsm.2025.10061> <https://doi.org/10.1017/rsm.2025.10061>.
-or <br/>Herold R (2026-10-11). *ctrdata: Retrieve and Analyze Clinical
+or <br/>Herold R (2026-11-14). *ctrdata: Retrieve and Analyze Clinical
 Trials Data from Public Registers*. R package version 1.26.3.9001,
 <https://cran.r-project.org/package=ctrdata>.
 </blockquote>
