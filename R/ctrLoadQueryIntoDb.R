@@ -206,7 +206,7 @@ ctrLoadQueryIntoDb <- function(
     verbose = FALSE) {
 
   ## check params
-  if (!is.null(ctgov2history)) {
+  if (exists("ctgov2history") && isTRUE(ctgov2history)) {
     lifecycle::deprecate_warn(
       when = "1.26.3.9000",
       what = "ctrLoadQueryIntoDb(ctgov2history)",
