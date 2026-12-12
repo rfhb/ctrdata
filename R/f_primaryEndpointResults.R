@@ -75,7 +75,7 @@ f.primaryEndpointResults <- function(df = NULL) {
       "clinical_results.outcome_list.outcome"
     ),
     "ctgov2" = c(
-      "resultsSection.outcomeMeasuresModule.outcomeMeasures.type",
+      "resultsSection.outcomeMeasuresModule.outcomeMeasures.type", # e.g. "PRIMARY"
       "resultsSection.outcomeMeasuresModule.outcomeMeasures"
     ),
     "isrctn" = c(
