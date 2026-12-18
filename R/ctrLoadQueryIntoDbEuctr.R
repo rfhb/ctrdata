@@ -602,18 +602,11 @@ ctrLoadQueryIntoDbEuctr <- function(
 
     # initiate counter
     importedresults <- 0L
-    eudractnumbersimportedresults <- NULL
 
     # import results data from ndjson files
     for (f in jsonFileList) {
 
       if (!file.exists(f) || file.size(f) == 0L) next
-
-      # get eudract id
-      eudractNumber <- sub(
-        paste0(".+", .Platform$file.sep, "(",
-               regEuctr, ")", .Platform$file.sep, ".+"),
-        "\\1", f)
 
       # update record(s) with results
       res <- try({
@@ -628,19 +621,19 @@ ctrLoadQueryIntoDbEuctr <- function(
       silent = TRUE)
 
       # inform user on failed trial
-      if (inherits(res, "try-error")) {
+      if (inherits(res, "try-error") || res == 0L) {
 
         warning(
           "Import of results failed for trial ",
-          eudractNumber, immediate. = TRUE)
+          sub(paste0(".+", .Platform$file.sep, "EU_Results_(",
+                     regEuctr, ").ndjson"), "\\1", f),
+          " from file ", f, immediate. = TRUE, call. = FALSE)
         res <- 0L
 
       } else {
 
-        # output is number of trials updated
-        eudractnumbersimportedresults <- c(
-          eudractnumbersimportedresults, eudractNumber)
-        importedresults <- importedresults + 1L
+        # number of trials updated from res updated records
+        importedresults <- importedresults + min(res, 1L)
 
       }
 
