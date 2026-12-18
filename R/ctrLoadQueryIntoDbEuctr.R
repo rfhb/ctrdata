@@ -569,9 +569,17 @@ ctrLoadQueryIntoDbEuctr <- function(
               "parsexml",
               # read source file
               readr::read_file(file(xmlFileList[f])),
-              # important parameters for conversion
-              V8::JS("{trim: true, ignoreAttrs: false, mergeAttrs: true,
-                      explicitRoot: false, explicitArray: false, xmlns: false}")),
+              #
+              # important parameters for conversion, source
+              # https://www.npmjs.com/package/xml2js#options
+              # ignoreAttrs (default: false): Ignore all XML attributes and only create text nodes.
+              # mergeAttrs (default: false): Merge attributes and child elements as properties of
+              # the parent, instead of keying attributes off a child attribute object.
+              # This option is ignored if ignoreAttrs is true.
+              # explicitArray (default: true): Always put child nodes in an array if true;
+              # otherwise an array is created only if there is more than one.
+              V8::JS("{trim: true, explicitRoot: false, explicitArray: false,
+                     ignoreAttrs: false, mergeAttrs: true, xmlns: false}")),
             #
             # remove remnants, replace conformity-breaking characters
             pattern = c(
