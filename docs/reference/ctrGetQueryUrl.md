@@ -55,6 +55,8 @@ for additional uses.
 # the address bar of the browser that shows results
 # from a query in one of the trial registers
 if (interactive()) try(ctrGetQueryUrl(), silent = TRUE)
+#> * Using clipboard content as register query URL: https://webr.r-wasm.org/latest/#code=eJx9kcFq3DAQhul1n0I4ULxkbdMcRbeXhoRCaEkaejUjadYWlSVHM2a70FufoO%2BQx%2Bi1917zNh1vzKan6jQz6Pv1z6%2BfPx4jDPjL4ZBaiBAO5Km1nB0wtHs0ub57HIH7p%2FOmTwM2Mmonwtz8l5jr36%2F%2B%2BEgMIdQj2K%2FQIZW2LO4%2B3954xmKjigWay64bQ%2BKLYr1erZxRbysVkzNea8q2pYcgRGlTCGjZp6i2Ap%2B6dt6gEHDR01qKmwTudsJ8%2BBA5XZpypdTD3DLm4RmPbvsRp5xMAOI0wGvouisf5AJtxx4I9ZtNRpoCk9577jfEkzvcH0bUPnKxEcWMnScBZsH399efvlzILvboz5l%2FDTlzjXzlMTg6%2BtmVFoKdAjDO7K6WnDJfwjGXk4D6%2Fk7JK0s2Wj8X5Vqdv8wE5Bat25WnEUjQ30ThRXRO9UyOIkTVM4%2BkmybvelN3sthkap%2BaxWtzJr9bLU3lY8U9Vianvfz56i8nY8Ob
+#> Warning: ctrGetQueryUrl(): no clinical trial register search URL found in parameter 'url' or in clipboard.
 
 # extract query parameters from search result URL
 # (URL was cut for the purpose of formatting only)

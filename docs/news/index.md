@@ -761,7 +761,7 @@ CRAN release: 2023-03-26
 - stop (instead of warning) if register host errors (e.g. incorrect
   number of records)
 - switch to use
-  [`curl::multi_download()`](https://jeroen.r-universe.dev/curl/reference/multi_download.html)
+  [`curl::multi_download()`](https://rdrr.io/pkg/curl/man/multi_download.html)
   which can resume retrievals from registers
 - require curl \>= 5.0
 

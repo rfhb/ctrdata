@@ -9,7 +9,7 @@ please cite this package as follows:
 
 Herold R (2026). “Aggregating and analysing clinical trials data from
 multiple public registers using R package ctrdata.” *Research Synthesis
-Methods*, *17*(3), 624–656. ISSN 1759-2879, 1759-2887.
+Methods*, *17*(3), 624-656. ISSN 1759-2879, 1759-2887.
 <doi:10.1017/rsm.2025.10061> <https://doi.org/10.1017/rsm.2025.10061>.
 or\
 Herold R (????). *ctrdata: Retrieve and Analyze Clinical Trials Data
@@ -343,7 +343,7 @@ names and values.
 \
 `# Interactive widget where nodes can be expanded,`\
 `# note that fields and values cannot be searched`\
-`jsonview``::`[`json_tree_view`](https://rdrr.io/pkg/jsonview/man/json_tree_view.html)`(``oneTrial``)`
+`jsonview``::``json_tree_view``(``oneTrial``)`
 
 ## Simple analysis of dates
 
@@ -605,7 +605,7 @@ alternative is:
 `result`` ``<-`` `[`dbGetFieldsIntoDf`](https://rfhb.github.io/ctrdata/reference/dbGetFieldsIntoDf.md)`(``"resultsSection.outcomeMeasuresModule"``, con ``=`` ``db``)`\
 \
 `# Create interactive widget`\
-`jsonview``::`[`json_tree_view`](https://rdrr.io/pkg/jsonview/man/json_tree_view.html)`(``result``[``result``[[``"_id"``]``]`` ``==`` ``"NCT02139397"``, ``-``1``]``)`
+`jsonview``::``json_tree_view``(``result``[``result``[[``"_id"``]``]`` ``==`` ``"NCT02139397"``, ``-``1``]``)`
 
 ![Ctgov2NestedResults](ctgov2nestedresults2.png)
 
@@ -1011,7 +1011,7 @@ MongoDB server, which are fast and do not consume R resources.
 \
 `# Create R object m to access the`\
 `# collection db created above`\
-`m`` ``<-`` `[`mongo`](https://jeroen.r-universe.dev/mongolite/reference/mongo.html)`(`\
+`m`` ``<-`` `[`mongo`](https://rdrr.io/pkg/mongolite/man/mongo.html)`(`\
 `  url ``=`` `[`paste0`](https://rdrr.io/r/base/paste.html)`(``db``[[``"url"``]``]``, ``"/"``, ``db``[[``"db"``]``]``)``,`\
 `  collection ``=`` ``db``[[``"collection"``]``]`\
 `)`\
